@@ -1,0 +1,5 @@
+{
+  "name": "VK AI - Voice King AI",
+  "description": "Powerful AI Voice Dubbing Application. Clone voices and dub content into 6+ languages with original tone and emotion.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
